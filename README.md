@@ -96,6 +96,12 @@ Python, pandas, NumPy, scikit-learn, XGBoost, SHAP, Matplotlib, Jupyter.
 
 Production data: Equinor Volve dataset. Data publisher: Equinor ASA. Data owners: Equinor (operator), ExxonMobil (partner), Bayerngas (partner) and the Norwegian Petroleum Directorate (NPD). The data is published under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 licence (https://creativecommons.org/licenses/by-nc-sa/4.0/); see [`VOLVE_DATA_LICENCE.txt`](VOLVE_DATA_LICENCE.txt). The data is provided "as is". The raw data file is not redistributed in this repository.
 
+## Licence
+
+Source code: MIT Licence (see `LICENSE`), limited to the code only.
+
+Volve data and everything derived from it (`results/`, `figures/`, notebook outputs): CC BY-NC-SA 4.0, credit Equinor, non-commercial use, no resale (see `VOLVE_DATA_LICENCE.txt`).
+
 ## Author
 
 Eburison Kenneth, BSc Petroleum Engineering, KNUST.
