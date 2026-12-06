@@ -1,0 +1,16 @@
+feature,group,average_rank,average_share_%
+Gas (yesterday),Previous-day fluids,1.0,85.8
+Wellhead pressure (yesterday),Pressure,3.5,2.0
+On stream hours (yesterday),Choke and operation,3.0,2.0
+Annulus pressure (yesterday),Pressure,8.0,1.4
+Water cut (yesterday),Previous-day fluids,6.5,1.2
+Downhole temperature (yesterday),Temperature,8.8,1.1
+Choke pressure drop (yesterday),Pressure,6.7,1.0
+Choke size (yesterday),Choke and operation,8.6,1.0
+Wellhead temperature (yesterday),Temperature,8.5,0.9
+GOR (yesterday),Previous-day fluids,7.8,0.8
+Well age (days),Well age,9.8,0.7
+Downhole pressure (yesterday),Pressure,10.2,0.5
+Water (yesterday),Previous-day fluids,12.9,0.5
+Tubing pressure drop (yesterday),Pressure,11.9,0.5
+Field injection (yesterday),Water injection,12.9,0.4

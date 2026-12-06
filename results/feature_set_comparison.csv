@@ -1,0 +1,8 @@
+,R2,R2,MAE,MAE
+model,Random Forest,XGBoost,Random Forest,XGBoost
+feature_set,,,,
+A. Readings only,-2.489,-0.435,244.456,190.399
+B. A + fluid ratios,-1.304,-0.24,214.728,186.797
+C. B + fluid volumes,0.757,0.856,74.283,55.21
+D. C + water injection,0.763,0.85,72.115,56.065
+E. D + yesterday's oil,0.789,0.895,65.566,41.69

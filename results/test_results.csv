@@ -1,0 +1,4 @@
+,R2,MAE
+Random Forest,0.84,56.495
+XGBoost,0.877,45.36
+Persistence (benchmark),0.921,17.126
