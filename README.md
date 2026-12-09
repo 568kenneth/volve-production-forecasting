@@ -1,7 +1,5 @@
 # One-Day-Ahead Oil Rate Forecasting with Random Forest and XGBoost, Equinor Volve Field.
 
-The analysis notebook runs end to end; further write-up is ongoing.
-
 A one-day-ahead oil-rate forecasting study on the public Equinor Volve dataset. Random Forest and XGBoost are trained on daily production records, then opened up with feature importance and SHAP to answer one question:
 
 > **Which production and operating parameters have the greatest influence on machine-learning-based production forecasts?**
